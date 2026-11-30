@@ -1,0 +1,4 @@
+outils/
+captures/
+.playwright-mcp/
+*.src
