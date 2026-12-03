@@ -2,3 +2,4 @@ outils/
 captures/
 .playwright-mcp/
 *.src
+*.bak-*
